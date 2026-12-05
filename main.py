@@ -10,7 +10,7 @@ Deterministic: the same tagline bytes are written on every run.
 import os
 import sys
 
-TAGLINE = "Nightshift: the x402 economy, counted on-chain, corrected in public."
+TAGLINE = "Nightshift: real x402 payments, counted on-chain, corrected in public."
 
 
 def main() -> int:
